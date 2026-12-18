@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>DoujinshiNyukoTenkenKoubou</RootNamespace>
+    <AssemblyName>DoujinshiNyukoTenkenKoubou</AssemblyName>
+    <StartupObject>DoujinshiNyukoTenkenKoubou.Program</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Nullable>disable</Nullable>
+    <DebugType Condition="'$(Configuration)'=='Release'">none</DebugType>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>同人誌入稿点検工房 (無料版)</Product>
+    <Description>同人誌原稿画像のサイズ・解像度・塗り足しを入稿前に点検するツール無料版</Description>
+  </PropertyGroup>
+  <!-- 外部NuGetパッケージ不使用(.NET 10標準ライブラリ+Windows標準APIのみ)。判断はTHIRD-PARTY-NOTICES.md。 -->
+</Project>
