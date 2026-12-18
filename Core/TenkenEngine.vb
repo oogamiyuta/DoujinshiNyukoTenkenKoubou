@@ -61,7 +61,7 @@ Public Module TenkenEngine
             $"形式: {i.Format} / {i.WidthPx}x{i.HeightPx}px / 解像度 {If(i.DpiX > 0, i.DpiX.ToString("0") & "dpi", "情報なし")} / {i.ColorMode}",
             $"必要サイズ: {r.RequiredWidthPx}x{r.RequiredHeightPx}px({preset.Name}、塗り足し{preset.BleedMm}mm)"}
         If r.Issues.Count = 0 Then lines.Add("問題は見つかりませんでした。") Else lines.AddRange(r.Issues.Select(Function(s) "・" & s))
-        Return String.Join(vbLf, lines)
+        Return String.Join(vbCrLf, lines)
     End Function
     Public Function DemoInfos() As List(Of ImageInfo)
         Return New List(Of ImageInfo) From {
